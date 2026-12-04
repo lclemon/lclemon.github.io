@@ -1,7 +1,94 @@
 ---
 layout: default
-title: Curriculum Vitae
+title: CV &amp; Credentials
+description: Curriculum vitae of Lee Clemon, PhD, PE, mechanical engineering expert witness.
 ---
-	<h1>{{ page.title }}</h1>
-<!-- <p> Email mclemon(at)berkeley{dot}edu for CV </p> -->
-<div class="body">  <embed src="../pdfs/industry_clemon_cv.pdf" type="application/pdf"/> </div> 
+{% assign cv_pdf = site.static_files | where: "path", "/assets/Clemon_CV_Expert.pdf" | first %}
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Curriculum Vitae</p>
+    <h1>Lee &ldquo;Mickey&rdquo; Clemon, PhD, PE</h1>
+    <p class="lede">Mechanical Engineering Expert: Product Failure, Pressure Systems, Machine Design &amp; Materials Handling</p>
+    {% if cv_pdf %}<p><a class="btn btn-primary" href="/assets/Clemon_CV_Expert.pdf">Download full CV (PDF)</a></p>{% endif %}
+  </div>
+</section>
+
+<section class="section cv">
+  <div class="wrap cv-grid">
+    <div class="cv-main">
+      <h2>Summary</h2>
+      <p>Licensed Professional Engineer (California) with a PhD in Mechanical Engineering from UC Berkeley and 15 years of experience in mechanical design, fabrication, testing and failure prevention. Six years as a design engineer at Sandia National Laboratories, designing, fabricating and testing hardware for a pressure-containing explosive destruction system, including structural calculations and field installation. Member of the ASME Boiler &amp; Pressure Vessel Code Section&nbsp;VIII, Division&nbsp;3 Resource Development Group since 2017, and of national and international committees on mechanical testing standards. Currently on the faculty of Mechanical Science and Engineering at the University of Illinois Urbana-Champaign.</p>
+
+      <h2>Expert witness and litigation experience</h2>
+      <ul>
+        <li><em>Rick Cullum v. Affordable Welding, US, Inc.</em>, No. 23 L 002930. Materials handling and load stability: a fall from a truck involving a shifting beam stack.</li>
+        <li><em>Cabalzar &amp; Cute v. Launceston City Council &amp; Dorset Council</em>, Tasmanian Civil and Administrative Tribunal, Nos. P/2023/34 &amp; P/2023/35 (2023). Materials handling assessment.</li>
+      </ul>
+
+      <h2>Professional experience</h2>
+      <h3>University of Illinois Urbana-Champaign <span class="dates">2024&ndash;present</span></h3>
+      <p class="role">Teaching Assistant Professor, Mechanical Science and Engineering</p>
+      <p>Teaches mechanical design and engineering practice; advises capstone design teams working on industry-sponsored product development projects.</p>
+
+      <h3>University of Technology Sydney, Australia <span class="dates">2018&ndash;2023</span></h3>
+      <p class="role">Senior Lecturer (2023); Lecturer / Assistant Professor (2018&ndash;2022); Adjunct Fellow (2023&ndash;present)</p>
+      <ul>
+        <li>Led research in additive manufacturing, robotic manufacturing and mechanical design as Chief Investigator on government- and industry-funded projects</li>
+        <li>Developed and taught Mechanical Design Fundamentals Studio and Additive Manufacturing; created two advanced-manufacturing degree programs</li>
+        <li>Program Co-Lead, Australian Research Council Training Centre for Collaborative Robotics in Advanced Manufacturing</li>
+      </ul>
+
+      <h3>Sandia National Laboratories, Livermore, CA <span class="dates">2011&ndash;2017</span></h3>
+      <p class="role">Member of Technical Staff (2011&ndash;2016); Senior Member of Technical Staff (2017)</p>
+      <ul>
+        <li>One of three staff mechanical engineers on the Explosive Destruction System for recovered chemical munitions. Responsible for design, fabrication, testing and configuration management of a significant portion of the system</li>
+        <li>Lead on waste-handling design and structural calculations; field support for installation, commissioning, removal and operator training</li>
+        <li>Design engineer for approximately 1,400 parts across two chemical-weapon destruction systems</li>
+        <li>Sole mechanical engineer on a research team maturing metal additive manufacturing for aerospace components</li>
+      </ul>
+    </div>
+
+    <aside class="cv-side">
+      <div class="side-block">
+        <h2>Licensure</h2>
+        <p>Professional Engineer, State of California (Mechanical)</p>
+      </div>
+      <div class="side-block">
+        <h2>Codes &amp; standards</h2>
+        <ul>
+          <li>ASME BPVC Section VIII, Division 3 (High-Pressure Vessels), Resource Development Group, 2017&ndash;present</li>
+          <li>ISO/TC 164 (Mechanical Testing of Metals), Standards Australia reference committee, 2020&ndash;present</li>
+          <li>Standards Australia MT-006, 2018&ndash;present</li>
+        </ul>
+      </div>
+      <div class="side-block">
+        <h2>Education</h2>
+        <ul>
+          <li>PhD, Mechanical Engineering, UC Berkeley, 2017</li>
+          <li>MS, Mechanical Engineering, UC Berkeley, 2013; Certificate in Management of Technology</li>
+          <li>BS, Mechanical Engineering, University of Kansas, 2011</li>
+        </ul>
+      </div>
+      <div class="side-block">
+        <h2>Affiliations</h2>
+        <ul>
+          <li>ASME, Life Member</li>
+          <li>Society of Manufacturing Engineers</li>
+          <li>Engineers Australia</li>
+          <li>Tau Beta Pi; Pi Tau Sigma</li>
+        </ul>
+      </div>
+      <div class="side-block">
+        <h2>Honors</h2>
+        <ul>
+          <li>ASME Dedicated Service Award, 2021</li>
+          <li>ASME Old Guard Early Career Award, 2019</li>
+        </ul>
+      </div>
+      <div class="side-block">
+        <h2>Publications</h2>
+        <p>Peer-reviewed journal and conference publications in manufacturing, additive manufacturing and mechanical design. A complete list is included in the full CV.</p>
+      </div>
+    </aside>
+  </div>
+</section>

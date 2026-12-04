@@ -1,4 +1,27 @@
-name: Lee Clemon
+title: Lee Clemon, PhD, PE
+tagline: Mechanical Engineering Expert
+description: >-
+  Mechanical engineering analysis and expert testimony for product liability,
+  injury and pressure-system cases. Licensed PE, PhD (UC Berkeley), former
+  Sandia National Laboratories engineer, ASME pressure vessel code committee member.
+url: https://leeclemon.com
+email: lee@leeclemon.com
 markdown: kramdown
-mathjax: true
-permalink: /blog/:year/:month/:day/:title
+
+# Legacy content from the 2018 site, kept in the repo history but not published.
+exclude:
+  - about
+  - blog
+  - code
+  - _posts
+  - pdfs
+  - _includes
+  - _layouts/posts.html
+  - images/Curl-mu-lag23pi.png
+  - images/Curl_friction.png
+  - images/Curl_friction_net.png
+  - images/Curl_simp_friction.png
+  - images/head_shot
+  - images/sample_control_chart.png
+  - README.md
+  - .DS_Store
