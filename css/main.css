@@ -68,7 +68,7 @@ p { margin: 0 0 1em; }
 
 /* Credentials bar */
 .credentials-bar { background: var(--bg-alt); border-bottom: 1px solid var(--line); }
-.cred-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; padding-top: 28px; padding-bottom: 28px; }
+.cred-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding-top: 28px; padding-bottom: 28px; }
 .cred-big { display: block; font-family: var(--serif); font-size: 1.6rem; color: var(--navy); font-weight: bold; }
 .cred-small { display: block; font-size: .88rem; color: var(--muted); }
 
@@ -127,7 +127,7 @@ p { margin: 0 0 1em; }
   .hero-photo { justify-self: start; order: -1; }
   .hero-photo img { width: 160px; height: 160px; }
   .card-grid { grid-template-columns: 1fr 1fr; }
-  .cred-grid { grid-template-columns: 1fr 1fr; }
+  .cred-grid { grid-template-columns: repeat(3, 1fr); }
   .footer-contact { text-align: left; }
 }
 @media (max-width: 560px) {
