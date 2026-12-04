@@ -1,26 +1,89 @@
 ---
 layout: default
-title: Lee Clemon, Ph.D.
+description: Mechanical engineering expert for product liability, injury and pressure-system cases. PE, PhD (UC Berkeley), former Sandia National Laboratories engineer, ASME BPVC Section VIII Division 3 committee member.
 ---
-<header>
-    <h2>Lee Clemon, Ph.D.</h1>
-    <p>Designer, Educator, Engineer, Specialist </p>
-  </header>
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">Mechanical Engineering Expert</p>
+      <h1>Engineering analysis for product liability and injury cases, built to hold up under scrutiny.</h1>
+      <p class="lede">I investigate mechanical failures, design and fabrication defects, pressure-system incidents and materials-handling injuries. I give counsel clear, tested opinions early, when they matter most.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:{{ site.email }}?subject=Case%20review%20request">Request a case review</a>
+        <a class="btn btn-ghost" href="/cv/">View credentials</a>
+      </div>
+    </div>
+    {% assign new_photo = site.static_files | where: "path", "/images/headshot.jpg" | first %}
+    <figure class="hero-photo">
+      <img src="{% if new_photo %}/images/headshot.jpg{% else %}/images/head_shot_sm.jpg{% endif %}" alt="Lee Clemon, PhD, PE">
+    </figure>
+  </div>
+</section>
 
-<div class="colleft">
-	<p>I'm an research engineer and educator specializing in mechanical systems, design, and additive and sustainable manufacturing. <a href="/about">Read more about me here.</a></p>
-</div><!-- /.blurb -->
+<section class="credentials-bar">
+  <div class="wrap cred-grid">
+    <div><span class="cred-big">PE</span><span class="cred-small">Licensed Professional Engineer (California)</span></div>
+    <div><span class="cred-big">PhD</span><span class="cred-small">Mechanical Engineering, UC Berkeley</span></div>
+    <div><span class="cred-big">Sandia</span><span class="cred-small">National Laboratories design engineer, 2011&ndash;2017</span></div>
+    <div><span class="cred-big">ASME</span><span class="cred-small">BPVC Section VIII, Div. 3 committee member since 2017</span></div>
+  </div>
+</section>
 
-<div class="colright">
-<h4> Select Posts</h4>
-<ul class="posts">
+<section class="section">
+  <div class="wrap">
+    <h2>Case types</h2>
+    <div class="card-grid">
+      <article class="card">
+        <h3>Product failure &amp; design defect</h3>
+        <p>Whether a product failed by design, manufacture or misuse. Alternative-design feasibility and conformance with industry standards.</p>
+      </article>
+      <article class="card">
+        <h3>Pressure vessels &amp; systems</h3>
+        <p>Vessels, piping, consumer pressurized products and containment. ASME Boiler &amp; Pressure Vessel Code compliance and structural integrity.</p>
+      </article>
+      <article class="card">
+        <h3>Materials handling &amp; shifting loads</h3>
+        <p>Falls and struck-by injuries from stacked, stored or transported loads. Load stability, securement and handling procedures.</p>
+      </article>
+      <article class="card">
+        <h3>Fabrication &amp; welding</h3>
+        <p>Weld quality, machining and assembly defects, and additively manufactured parts, measured against specifications and good practice.</p>
+      </article>
+      <article class="card">
+        <h3>Machine design &amp; mechanisms</h3>
+        <p>Fasteners, joints, shafts and mechanical assemblies: how they are meant to work, and why they come apart.</p>
+      </article>
+      <article class="card">
+        <h3>Testing &amp; analysis</h3>
+        <p>Purpose-built mechanical tests, finite element analysis and calculations that check the specific causation question in your case.</p>
+      </article>
+    </div>
+    <p class="more-link"><a href="/services/">How I work with counsel &rarr;</a></p>
+  </div>
+</section>
 
-	  {% for post in site.posts %}
-	    <li><span>{{ post.date | date_to_string }}</span> » <a href="{{ post.url }}" title="{{ post.title }}">{{ post.title }}</a></li>
-	  {% endfor %}
-	</ul>
-</div>
+<section class="section section-alt">
+  <div class="wrap two-col">
+    <div>
+      <h2>Opinions that survive a Rule 702 challenge</h2>
+      <p>Courts now require the party offering an expert to show the opinion reliably applies sound methods to the facts. Engineering experts are most often excluded for untested theories, unsupported alternative designs and opinions outside their expertise. My work is built to avoid those failures from the start.</p>
+    </div>
+    <ol class="method-list">
+      <li><strong>Preserve and document.</strong> Evidence is photographed, measured and handled so it stays examinable.</li>
+      <li><strong>State the hypotheses.</strong> Every plausible mechanism is listed, not just the convenient one.</li>
+      <li><strong>Test the link that carries the opinion.</strong> Exemplar testing, analysis or calculation targets the specific causation question.</li>
+      <li><strong>Rule out alternatives on the record.</strong> Each alternative is addressed with evidence.</li>
+      <li><strong>Stay in scope.</strong> If a question needs a different specialty, I say so early.</li>
+    </ol>
+  </div>
+</section>
 
-<div class="colright">
-	
-</div>
+<section class="section cta-band">
+  <div class="wrap cta-inner">
+    <div>
+      <h2>Evaluating a mechanical case?</h2>
+      <p>An early technical read costs far less than a theory that falls apart after disclosure. Send the party names, product and incident date for a conflict check and a short call.</p>
+    </div>
+    <a class="btn btn-light" href="mailto:{{ site.email }}?subject=Case%20review%20request">Request a case review</a>
+  </div>
+</section>
